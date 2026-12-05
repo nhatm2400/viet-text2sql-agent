@@ -56,7 +56,7 @@ and 1,618 eligible test questions across 42 databases, with explicit exclusion l
 These are package sizes, not completed model-evaluation counts or official benchmark scores.
 See [the protocol, pilot and commands](docs/VITEXT2SQL_LOCAL_EVAL.vi.md).
 
-**Tiếng Việt:** [đề án và hướng dẫn đọc repo](docs/PROPOSAL.vi.md).
+**Tiếng Việt:** [đề án, phụ lục và hướng dẫn đọc repo](docs/PROPOSAL.vi.md).
 Mục §14 giải thích các thư mục và file chính.
 
 
